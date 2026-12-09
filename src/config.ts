@@ -34,4 +34,10 @@ export const config = {
   nodeEnv: readNodeEnv(process.env.NODE_ENV),
   appName: readNonEmpty("APP_NAME", process.env.APP_NAME, "express-crud-api"),
   jsonBodyLimit: readNonEmpty("JSON_BODY_LIMIT", process.env.JSON_BODY_LIMIT, "100kb"),
+  aboutTitle: readNonEmpty("ABOUT_TITLE", process.env.ABOUT_TITLE, "About this API"),
+  aboutDescription: readNonEmpty(
+    "ABOUT_DESCRIPTION",
+    process.env.ABOUT_DESCRIPTION,
+    "A TypeScript Express API with in-memory task CRUD."
+  ),
 };

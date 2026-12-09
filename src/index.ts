@@ -1,6 +1,7 @@
 import express from "express";
 import type { NextFunction, Request, Response } from "express";
 import { config } from "./config";
+import { aboutRouter } from "./routes/about";
 import { tasksRouter } from "./routes/tasks";
 
 const app = express();
@@ -15,6 +16,7 @@ app.get("/health", (_req, res) => {
   });
 });
 
+app.use("/about", aboutRouter);
 app.use("/tasks", tasksRouter);
 
 app.use((_req, res) => {
